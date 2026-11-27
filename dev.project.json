@@ -1,0 +1,11 @@
+{
+	"name": "result-dev",
+	"tree": {
+		"$className": "DataModel",
+		"ReplicatedStorage": {
+			"$className": "ReplicatedStorage",
+			"$path": "Packages",
+			"Result": {"$path": "./default.project.json"}
+		}
+	}
+}

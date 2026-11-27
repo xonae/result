@@ -1,0 +1,13 @@
+[package]
+name = "xonae/result"
+description = "Lightweight functional-style Result implementation"
+authors = ["xonae"]
+repository = "https://github.com/xonae/result"
+version = "1.0.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+exclude = ["**"]
+include = ["src", "src/**", "wally.toml", "wally.lock", "default.project.json", "LICENSE", "README.md"]
+license = "MIT"
+
+[dependencies]
